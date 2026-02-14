@@ -6,9 +6,7 @@
 
 - **Exiting**: Press the `q` key to quit and close the game.
 
-- **Restarting**: Press the `ESC` key to go back to the main menu.
-
-- **Pausing**: Press the `p` key to pause the game. 
+- **Settings**: Press the `ESC` key to pause the game and bring up to the settings menu. You can also go to the main menu from here.
 
 - **Respawn**: If you have died, you can press the `r` key to respawn.
 
