@@ -4,7 +4,7 @@
 
 ### Game state management 
 
-- **Exiting**: Press the `q` key to quit and close the game.
+- **Exiting**: Press the `q` key to open the menu to quit and close the game.
 
 - **Settings**: Press the `ESC` key to pause the game and bring up to the settings menu. You can also go to the main menu from here.
 
