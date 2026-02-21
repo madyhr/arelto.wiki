@@ -31,10 +31,12 @@ The RL environment in Arelto is not like a normal Gymnasium environment. Unlike 
 
 #### Observations
 
-The enemy has a raycaster with number of rays as defined in `include/constants/ray_caster.h`. For each ray the observation space contains both the distance and the entity type that the ray hit (e.g., `player`, `enemy`, `terrain` or `projectile`). It means that there are both continuous and categorical (discrete) observations. With a number of rays equal to _N_ and a history length of _M_, we then have
+The enemy has a raycaster with number of rays as defined in `include/constants/ray_caster.h`. For each ray the observation space contains both the distance and the entity type that the ray hit (e.g., `player`, `enemy`, `terrain` or `projectile`). Each ray can hit up to 2 targets and return the corresponding distances and types: One "blocking" type and one "non-blocking" type. This difference is that if a ray hits a blocking type, it does not continue to traverse along its direction. If it hits a non-blocking type, it adds the first non-blocking hit's type and distance to the observations, but continues to traverse along its direction until a blocking type is hit. The entity types that are blocking and non-blocking are defined in the `types.h` (see `kMaskRayHitBlockingTypes`).  
+
+What this also means is that there are both continuous and categorical (discrete) observations. With a number of rays equal to _N_ and a history length of _M_, we then have
 
 ```math
-\mathcal{O} = (\text{ray\_distances}, \text{ray\_types}),  \quad |\mathcal{O}| = 2\cdot(N M)
+\mathcal{O} = (\text{ray\_distances}, \text{ray\_types}),  \quad |\mathcal{O}| = 4\cdot(N M)
 ```
 
 #### Actions
