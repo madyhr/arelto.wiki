@@ -18,7 +18,9 @@
 
 - **Actions**: Use `MB1` to shoot a `Fireball` or `MB2` to shoot a `Frostbolt` towards the cursor. 
 
-- **Leveling up**: Once you gather enough experience points, you will be given a choice between 3 upgrades.
+- **Leveling up**: Once you gather enough experience points, you will be given a choice between 3 upgrades to your spells.
+
+- **Items**: Whenever an enemy dies, there is a small chance for a chest to spawn. Chests contain items that improve your stats or provide other beneficial effects. 
 
 ## RL
 
